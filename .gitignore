@@ -1,0 +1,7 @@
+/.idea/
+/target/
+/data/
+/src/main/resources/application.yml
+/application.yml
+*.db
+*.log
